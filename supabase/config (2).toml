@@ -1,0 +1,4 @@
+project_id = "jzcflxcyecfdggdowqjh"
+
+[functions.enhance-description]
+verify_jwt = false
